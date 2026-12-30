@@ -1,0 +1,798 @@
+[
+ {
+  "id": "browser-ufc-6",
+  "name": "EA SPORTS UFC 6 Ultimate Edition",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": true,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/ufc-6/cover.webp",
+   "hero": "/assets/ps5/ufc-6/background.webp",
+   "tall": "/assets/ps5/ufc-6/tall.webp",
+   "card": "/assets/ps5/ufc-6/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "EA SPORTS UFC 6 Ultimate Edition",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  },
+  "titleInArt": true
+ },
+ {
+  "id": "browser-grand-theft-auto-vi",
+  "name": "Grand Theft Auto VI",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": true,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/grand-theft-auto-vi/cover.webp",
+   "hero": "/assets/ps5/grand-theft-auto-vi/background.webp",
+   "logo": "/assets/ps5/grand-theft-auto-vi/logo.webp",
+   "tall": "/assets/ps5/grand-theft-auto-vi/tall.webp",
+   "card": "/assets/ps5/grand-theft-auto-vi/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Grand Theft Auto VI",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-marvels-spider-man-2",
+  "name": "Marvel's Spider-Man 2",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": true,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/marvels-spider-man-2/cover.webp",
+   "hero": "/assets/ps5/marvels-spider-man-2/background.webp",
+   "logo": "/assets/ps5/marvels-spider-man-2/logo.webp",
+   "tall": "/assets/ps5/marvels-spider-man-2/tall.webp",
+   "card": "/assets/ps5/marvels-spider-man-2/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Marvel's Spider-Man 2",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-the-last-of-us-part-ii-remastered",
+  "name": "The Last of Us Part II Remastered",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": true,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/the-last-of-us-part-ii-remastered/cover.webp",
+   "hero": "/assets/ps5/the-last-of-us-part-ii-remastered/background.webp",
+   "tall": "/assets/ps5/the-last-of-us-part-ii-remastered/tall.webp",
+   "card": "/assets/ps5/the-last-of-us-part-ii-remastered/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "The Last of Us Part II Remastered",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  },
+  "titleInArt": true
+ },
+ {
+  "id": "browser-god-of-war-ragnarok",
+  "name": "God of War Ragnarök",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": true,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/god-of-war-ragnarok/cover.webp",
+   "hero": "/assets/ps5/god-of-war-ragnarok/background.webp",
+   "logo": "/assets/ps5/god-of-war-ragnarok/logo.webp",
+   "tall": "/assets/ps5/god-of-war-ragnarok/tall.webp",
+   "card": "/assets/ps5/god-of-war-ragnarok/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "God of War Ragnarök",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-astro-bot",
+  "name": "Astro Bot",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/astro-bot/cover.webp",
+   "hero": "/assets/ps5/astro-bot/background.webp",
+   "tall": "/assets/ps5/astro-bot/tall.webp",
+   "card": "/assets/ps5/astro-bot/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Astro Bot",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-red-dead-redemption-2",
+  "name": "Red Dead Redemption 2",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/red-dead-redemption-2/cover.webp",
+   "hero": "/assets/ps5/red-dead-redemption-2/background.webp",
+   "logo": "/assets/ps5/red-dead-redemption-2/logo.webp",
+   "tall": "/assets/ps5/red-dead-redemption-2/tall.webp",
+   "card": "/assets/ps5/red-dead-redemption-2/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Red Dead Redemption 2",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-black-myth-wukong",
+  "name": "Black Myth: Wukong",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/black-myth-wukong/cover.webp",
+   "hero": "/assets/ps5/black-myth-wukong/background.webp",
+   "logo": "/assets/ps5/black-myth-wukong/logo.webp",
+   "tall": "/assets/ps5/black-myth-wukong/tall.webp",
+   "card": "/assets/ps5/black-myth-wukong/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Black Myth: Wukong",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-ea-sports-fc-27",
+  "name": "EA SPORTS FC 27",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/ea-sports-fc-27/cover.webp",
+   "hero": "/assets/ps5/ea-sports-fc-27/background.webp",
+   "logo": "/assets/ps5/ea-sports-fc-27/logo.webp",
+   "tall": "/assets/ps5/ea-sports-fc-27/tall.webp",
+   "card": "/assets/ps5/ea-sports-fc-27/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "EA SPORTS FC 27",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "dragon-ball-sparking-zero",
+  "name": "DRAGON BALL: Sparking! ZERO",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/dragon-ball-sparking-zero/cover.webp",
+   "hero": "/assets/ps5/dragon-ball-sparking-zero/background.webp",
+   "logo": "/assets/ps5/dragon-ball-sparking-zero/logo.webp",
+   "tall": "/assets/ps5/dragon-ball-sparking-zero/tall.webp",
+   "card": "/assets/ps5/dragon-ball-sparking-zero/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "DRAGON BALL: Sparking! ZERO",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-grand-theft-auto-v",
+  "name": "Grand Theft Auto V",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/grand-theft-auto-v/cover.webp",
+   "hero": "/assets/ps5/grand-theft-auto-v/background.webp",
+   "tall": "/assets/ps5/grand-theft-auto-v/tall.webp",
+   "card": "/assets/ps5/grand-theft-auto-v/card.webp",
+   "logo": "/assets/ps5/grand-theft-auto-v/logo.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Grand Theft Auto V",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-call-of-duty",
+  "name": "Call of Duty",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/call-of-duty/cover.webp",
+   "hero": "/assets/ps5/call-of-duty/background.webp",
+   "logo": "/assets/ps5/call-of-duty/logo.webp",
+   "tall": "/assets/ps5/call-of-duty/tall.webp",
+   "card": "/assets/ps5/call-of-duty/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Call of Duty",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-elden-ring",
+  "name": "Elden Ring",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/elden-ring/cover.webp",
+   "hero": "/assets/ps5/elden-ring/background.webp",
+   "logo": "/assets/ps5/elden-ring/logo.webp",
+   "tall": "/assets/ps5/elden-ring/tall.webp",
+   "card": "/assets/ps5/elden-ring/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Elden Ring",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-cyberpunk-2077",
+  "name": "Cyberpunk 2077",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/cyberpunk-2077/cover.webp",
+   "hero": "/assets/ps5/cyberpunk-2077/background.webp",
+   "logo": "/assets/ps5/cyberpunk-2077/logo.webp",
+   "tall": "/assets/ps5/cyberpunk-2077/tall.webp",
+   "card": "/assets/ps5/cyberpunk-2077/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Cyberpunk 2077",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-hogwarts-legacy",
+  "name": "Hogwarts Legacy",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/hogwarts-legacy/cover.webp",
+   "hero": "/assets/ps5/hogwarts-legacy/background.webp",
+   "tall": "/assets/ps5/hogwarts-legacy/tall.webp",
+   "card": "/assets/ps5/hogwarts-legacy/card.webp",
+   "logo": "/assets/ps5/hogwarts-legacy/logo.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Hogwarts Legacy",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-marvels-spider-man-miles-morales",
+  "name": "Marvel’s Spider-Man: Miles Morales",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/marvels-spider-man-miles-morales/cover.webp",
+   "hero": "/assets/ps5/marvels-spider-man-miles-morales/background.webp",
+   "tall": "/assets/ps5/marvels-spider-man-miles-morales/tall.webp",
+   "card": "/assets/ps5/marvels-spider-man-miles-morales/card.webp",
+   "logo": "/assets/ps5/marvels-spider-man-miles-morales/logo.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Marvel’s Spider-Man: Miles Morales",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-ghost-of-tsushima",
+  "name": "Ghost of Tsushima",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/ghost-of-tsushima/cover.webp",
+   "hero": "/assets/ps5/ghost-of-tsushima/background.webp",
+   "logo": "/assets/ps5/ghost-of-tsushima/logo.webp",
+   "tall": "/assets/ps5/ghost-of-tsushima/tall.webp",
+   "card": "/assets/ps5/ghost-of-tsushima/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Ghost of Tsushima",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-resident-evil-4",
+  "name": "Resident Evil 4",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/resident-evil-4/cover.webp",
+   "hero": "/assets/ps5/resident-evil-4/background.webp",
+   "logo": "/assets/ps5/resident-evil-4/logo.webp",
+   "tall": "/assets/ps5/resident-evil-4/tall.webp",
+   "card": "/assets/ps5/resident-evil-4/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Resident Evil 4",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-horizon-forbidden-west",
+  "name": "Horizon Forbidden West",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/horizon-forbidden-west/cover.webp",
+   "hero": "/assets/ps5/horizon-forbidden-west/background.webp",
+   "logo": "/assets/ps5/horizon-forbidden-west/logo.webp",
+   "tall": "/assets/ps5/horizon-forbidden-west/tall.webp",
+   "card": "/assets/ps5/horizon-forbidden-west/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Horizon Forbidden West",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-mortal-kombat-1",
+  "name": "Mortal Kombat 1",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/mortal-kombat-1/cover.webp",
+   "hero": "/assets/ps5/mortal-kombat-1/background.webp",
+   "logo": "/assets/ps5/mortal-kombat-1/logo.webp",
+   "tall": "/assets/ps5/mortal-kombat-1/tall.webp",
+   "card": "/assets/ps5/mortal-kombat-1/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Mortal Kombat 1",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-tekken-8",
+  "name": "TEKKEN 8",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/tekken-8/cover.webp",
+   "hero": "/assets/ps5/tekken-8/background.webp",
+   "logo": "/assets/ps5/tekken-8/logo.webp",
+   "tall": "/assets/ps5/tekken-8/tall.webp",
+   "card": "/assets/ps5/tekken-8/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "TEKKEN 8",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-assassins-creed-shadows",
+  "name": "Assassin’s Creed Shadows",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/assassins-creed-shadows/cover.webp",
+   "hero": "/assets/ps5/assassins-creed-shadows/background.webp",
+   "logo": "/assets/ps5/assassins-creed-shadows/logo.webp",
+   "tall": "/assets/ps5/assassins-creed-shadows/tall.webp",
+   "card": "/assets/ps5/assassins-creed-shadows/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Assassin’s Creed Shadows",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-clair-obscur-expedition-33",
+  "name": "Clair Obscur: Expedition 33",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/clair-obscur-expedition-33/cover.webp",
+   "hero": "/assets/ps5/clair-obscur-expedition-33/background.webp",
+   "logo": "/assets/ps5/clair-obscur-expedition-33/logo.webp",
+   "tall": "/assets/ps5/clair-obscur-expedition-33/tall.webp",
+   "card": "/assets/ps5/clair-obscur-expedition-33/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Clair Obscur: Expedition 33",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-forza-horizon-5",
+  "name": "Forza Horizon 5",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/forza-horizon-5/cover.webp",
+   "hero": "/assets/ps5/forza-horizon-5/background.webp",
+   "logo": "/assets/ps5/forza-horizon-5/logo.webp",
+   "tall": "/assets/ps5/forza-horizon-5/tall.webp",
+   "card": "/assets/ps5/forza-horizon-5/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Forza Horizon 5",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ },
+ {
+  "id": "browser-stellar-blade",
+  "name": "Stellar Blade",
+  "source": "manual",
+  "platform": "ps5",
+  "category": "game",
+  "installed": true,
+  "favorite": false,
+  "hidden": false,
+  "guideOnly": true,
+  "art": {
+   "grid": "cover",
+   "capsule": "cover",
+   "banner": "cover",
+   "hero": "hero",
+   "logo": "logo",
+   "tall": "tall",
+   "card": "card"
+  },
+  "fastArt": {
+   "cover": "/assets/ps5/stellar-blade/cover.webp",
+   "hero": "/assets/ps5/stellar-blade/background.webp",
+   "logo": "/assets/ps5/stellar-blade/logo.webp",
+   "tall": "/assets/ps5/stellar-blade/tall.webp",
+   "card": "/assets/ps5/stellar-blade/card.webp"
+  },
+  "screenshots": [],
+  "meta": {
+   "title": "Stellar Blade",
+   "description": "One or two sponsored offers unlock a guide for streaming this game from your own PS5."
+  }
+ }
+]
